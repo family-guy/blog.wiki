@@ -1,2 +1,2 @@
 - change `git server` to `git host` in wiki diagram
-- wiki typos
+- typos
